@@ -34,12 +34,12 @@
 
 
 # 💫 About Me:
-🔭 I’m currently working on Bank Management System Project & My own Project.<br>
-👯 I’m looking to collaborate on friends as well as Our Project<br>
-🤝 I’m looking for help with developing many Java developer that can find the user easily.<br>
-🌱 I’m currently learning DSA java DSA Apptitude system Design by pw skills ( Physics wallah )<br>
-💬 Ask me about - java,Kotlin, HTML, CSS, JAVASCRIPT | DBMS | MongoDB |MySQL | DSA | System Design | PHOTOGRAPHY & EDITER |<br>
-⚡ Fun fact - coding lover , singing ,Blogger,youTube,Gym,consistency
+I am a Full Stack Java Developer with strong skills in Java, Spring Boot, Hibernate, MySQL, and REST APIs. I enjoy building scalable, user-friendly applications and solving real-world problems through clean code and efficient backend design.
+
+I consistently practice Data Structures and Algorithms in Java, which strengthens my problem-solving skills for product and service-based engineering roles.
+
+Technical Skills:
+Java, OOP, Spring Boot, Hibernate, JDBC, MySQL, REST APIs, HTML, CSS, JavaScript, React, Git, GitHub, Maven, SQL
 
 
 
