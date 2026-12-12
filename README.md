@@ -1,99 +1,54 @@
-<h3 align="center">  <img src="https://readme-typing-svg.herokuapp.com?font=roboto&color=ffffff&size=25&center=true&vCenter=true&lines=Welcome+to+my+GitHub profile! "> </h3>
+# Hi, I'm Lakshman Kumar 👋
 
-[![MasterHead](https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/dempgi7-520f8d5f-63d4-4453-8822-dbc149ae27f8.gif?alt=media&token=91c0c7b2-93c3-4029-b011-1a8703c5730d)](https://lakshmanroy.github.io/)
-<h1 align="center">👋 Hii I'm Lakshman kumar</h1>
-<h2 align="center">A passionate Java Full Stack Developer from India.</h2>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+### Java Full Stack Developer | Java • Spring Boot • Hibernate/JPA • MySQL • REST APIs • React
 
-<a class="libutton" href="https://www.linkedin.com/in/lakshman-kumar-89805a251" target="_blank">⚡Follow our pages 🌱🌱🌱</a>
-<a class="libutton" href="https://www.youtube.com/channel/UCxYB3L0k7ZMo4jTHpvk3qLA" target="_blank">⚡Subscribe on YouTube🌱
-</a>
+I build clean, scalable backend services and full-stack web applications using **Java, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, MySQL, and JavaScript/React**, backed by consistent practice in Data Structures, Algorithms, and SQL.
 
+- 🎯 **Open To:** Java Full Stack Developer | Java Backend Developer | Software Engineer (Immediate / Urgent Joiner)
+- 🎓 **Training:** Java Full Stack Development — JSpiders
+- 📍 **Location:** India (Bengaluru / Open to Relocation & Hybrid)
+- ✉️ **Direct Contact:** `lakshman.kumar.dev@example.com` *(update with your active email)*
 
+---
 
-<br>
-<p align = "center">   
-  <a href = "https://www.linkedin.com/in/lakshman-kumar-89805a251/">
-    <img src="https://user-images.githubusercontent.com/61582763/195151461-61e11fc9-6bbc-4ef5-939a-a75126302a94.png" alt = "LinkedIn Icon">
-  </a>
+## 🔗 Quick Links for Recruiters & Hiring Managers
 
-  <a href = "https://www.youtube.com/@thelkrdvlog">
-    <img src="https://user-images.githubusercontent.com/61582763/195150275-6c3d5420-cf2f-4bb9-8a19-7a323f8d0c40.png" alt = "YouTube Icon">
-  </a> 
-  
-  <a href = "https://lakshmanroy.github.io/">
-    <img src="https://user-images.githubusercontent.com/61582763/195259844-5fc8775f-2f4a-40cd-ba25-9ad39a4faaa4.png" alt = "Medium Icon" width=64px>
-  </a>
-   <a href = "https://twitter.com/LakashmanK19317">
-    <img src="https://user-images.githubusercontent.com/61582763/195151346-677c8197-2950-4b50-a0cd-af7d84c812a9.png" alt = "Twitter Icon">
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshman-kumar-89805a251/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://lakshmanroy.github.io/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Lakshmanroy/)
+[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@thelkrdvlog)
 
-<br>
+---
 
+## 🛠️ Core Tech Stack
 
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & Core Java** | Java (OOP, Collections, Exception Handling, Multithreading, Streams), Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JDBC, RESTful APIs, Maven |
+| **Frontend** | HTML5, CSS3, JavaScript (ES6+), React |
+| **Database & Tools** | MySQL, SQL (Joins, Indexing, CRUD), Git, GitHub, Postman, IntelliJ IDEA, VS Code |
 
-# 💫 About Me:
-I am a Full Stack Java Developer with strong skills in Java, Spring Boot, Hibernate, MySQL, and REST APIs. I enjoy building scalable, user-friendly applications and solving real-world problems through clean code and efficient backend design.
+---
 
-I consistently practice Data Structures and Algorithms in Java, which strengthens my problem-solving skills for product and service-based engineering roles.
+## 🚀 Featured Java Full Stack Projects
 
-Technical Skills:
-Java, OOP, Spring Boot, Hibernate, JDBC, MySQL, REST APIs, HTML, CSS, JavaScript, React, Git, GitHub, Maven, SQL
+> *Click any project repository below to inspect source code, architecture, API endpoints, and setup steps.*
 
+1. **[Full-Stack Web Application (Spring Boot + MySQL + Frontend)](https://github.com/lakshmanroy)**
+   - Built RESTful CRUD APIs using **Spring Boot** and **Spring Data JPA** connected to **MySQL**.
+   - Implemented layered architecture (`Controller` → `Service` → `Repository`), request validation, and clean error handling.
+2. **[REST API Service with MySQL & Postman Testing](https://github.com/lakshmanroy)**
+   - Designed relational database tables, entity mappings, and query operations in MySQL.
+   - Verified endpoints, HTTP status codes, and JSON payloads with Postman.
+3. **[Java & SQL Problem-Solving / Core Modules](https://github.com/lakshmanroy)**
+   - Practiced algorithmic problem-solving, OOP design, and SQL query writing in Java.
 
+---
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/lakshman.roy.5249) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/official.lkrd/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshman-kumar-89805a251/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/channel/UCxYB3L0k7ZMo4jTHpvk3qLA) 
+## 💼 How to Reach Me Quickly
 
-# 💻 Tech Stack:
-<img alt="Kotlin" src="https://img.shields.io/badge/kotlin-%230095D5.svg?&style=for-the-badge&logo=kotlin&logoColor=white"/> ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=plastic&logo=android&logoColor=%a4c639)  ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=java&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![IOS](https://img.shields.io/badge/IOS-%2320232a.svg?style=plastic&logo=apple&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black)
+If you are hiring for a **Java Full Stack** or **Java Backend** role and would like a project walkthrough, code review, or interview schedule:
 
-# 📈 Github Stats:
-
-<div style="text-align: center;">
-  <div style="flex: 1;"></div> <!-- Lakshman roy -->
-  <img height="135px" src="https://github-readme-stats.vercel.app/api?username=Lakshmanroy&hide_title=true&hide_border=true&show_icons=true&line_height=21&text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fffc4d,52fa5a&theme=graywhite" />
-  <img height="135px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshmanroy&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" />
-  <div style="flex: 1;"></div> <!-- Lakshman Roy -->
-</div>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Lakshmanroy&theme=onedark&no-frame=false&no-bg=true&margin-w=4)
-
-## 🐦 Latest Tweet
-[![](https://gtce.itsvg.in/api?username=https://twitter.com/Lakshman_kumar)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
-
-<p align="center">
-<a href="https://github.com/lakshmanroy/github-readme-activity-graph#gh-light-mode-only">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lakshman Roy&theme=react&area=true&hide_border=true#gh-light-mode-only" width="100%">
-</a>
-<a href="https://github.com/lakshmanroy/github-readme-activity-graph#gh-dark-mode-only">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lakshman kumar&theme=dracula&area=true&hide_border=true#gh-dark-mode-only" width="100%">
-</a>
-</p>
-
-## 🛡️ LeetCode Badges 
-<p align="">
-  <img width="120px" height="120px" src="https://assets.leetcode.com/static_assets/marketing/lg100.png" alt="hacktoberfest-docker"/>
-    <img width="120px" height="120px" src="https://assets.leetcode.com/static_assets/marketing/lg50.png" alt="hacktoberfest-docker"/>
-    <img width="120px" height="120px" src="https://assets.leetcode.com/static_assets/public/images/badges/dcc-2024-5.png" alt="hacktoberfest-docker"/>
-   <img width="120px" height="120px" src="https://assets.leetcode.com/static_assets/public/images/badges/dcc-2024-4.png" alt="hacktoberfest-docker"/>
-     <img width="120px" height="120px" src="https://assets.leetcode.com/static_assets/public/images/badges/dcc-2024-2.png" alt="hacktoberfest-docker"/>
-   <img width="120px" height="120px" src="https://assets.leetcode.com/static_assets/public/images/badges/dcc-2024-6.png" alt="hacktoberfest-docker"/>
-</p>
-
-### ✍️ Random Lakshman kumar Android developer Quotes
-![](https://play.google.com/console/u/0/developers/5539056037015376756/app-list?pli=1)
-
-### 🔝 Top Contributed Repo
-![](https://github.com/The-LKRD-Project)
-
-### 😂 Random Lakshman kumar Android developer Meme
-<img src="https://play.google.com/console/u/0/developers/5539056037015376756/app-list?pli=1/" width="512px"/>
-
-
-[![](https://visitcount.itsvg.in/api?id=Lakshmankumar&label=10236&color=11&icon=5&pretty=true)](https://visitcount.itsvg.in)
- 
-<h3 align="left">Know More About me:</h3>
-<p><a href="https://lakshmanroy.github.io/"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="LakshmanRoy" /></a></p><br><br>
+- **LinkedIn:** [linkedin.com/in/lakshman-kumar-89805a251](https://www.linkedin.com/in/lakshman-kumar-89805a251/)
+- **GitHub:** [github.com/lakshmanroy](https://github.com/lakshmanroy)
+- **Portfolio:** [lakshmanroy.github.io](https://lakshmanroy.github.io/)
