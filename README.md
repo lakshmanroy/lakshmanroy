@@ -7,7 +7,7 @@ I build clean, scalable backend services and full-stack web applications using *
 - 🎯 **Open To:** Java Full Stack Developer | Java Backend Developer | Software Engineer (Immediate / Urgent Joiner)
 - 🎓 **Training:** Java Full Stack Development — JSpiders
 - 📍 **Location:** India (Bengaluru / Open to Relocation & Hybrid)
-- ✉️ **Direct Contact:** `lakshman.kumar.dev@example.com` *(update with your active email)*
+- ✉️ **Direct Contact:** `lkrd4445@gmail.com`
 
 ---
 
